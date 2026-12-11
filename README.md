@@ -1,5 +1,5 @@
-- 👋 Hi, I’m Andrew Schwirzinski
-- 👀 I’m interested in coding, animal rescue and training, DIY home improvement projects and history
+- 👋 Hi, I’m Andrew 
+- 👀 I’m interested in automation and controls
 - 📫 How to reach me ... aschwirzinski@gmail.com
 
 
